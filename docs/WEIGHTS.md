@@ -21,5 +21,5 @@ This repository pins **two** snapshots, each with its own `dimer-base-manifest.j
 ## DIMER hosting
 
 - Apache-2.0 (GLiNER) and MIT (encoder assets) both permit use, modification, redistribution and commercial use subject to preservation of the license and notices. DIMER may mirror both pinned snapshots in its model store under those terms.
-- Loader trust boundary: `gliner` 0.2.29 `from_pretrained`, which builds the native Transformers `DebertaV2Model` for this checkpoint; the pipeline passes no `trust_remote_code` (the library exposes no such parameter) and the library's own `trust_remote_code=True` branches in `modeling/encoder.py` are not taken for a DeBERTa-v2 encoder.
+- Loader trust boundary: `gliner` 0.2.30 `from_pretrained`, which builds the native Transformers `DebertaV2Model` for this checkpoint; the pipeline passes no `trust_remote_code` (the library exposes no such parameter) and the library's own `trust_remote_code=True` branches in `modeling/encoder.py` are not taken for a DeBERTa-v2 encoder.
 - Runtime dependency (2026-09-12): building the fast DeBERTa-v2 tokenizer from `spm.model` requires `protobuf` and `sentencepiece`, both pinned in `pyproject.toml`; with them present the load and a CPU smoke executed offline (see the card's Runtime section).

@@ -67,9 +67,9 @@ Before changing the registry status from `Candidate` to `Release-grade`:
 4. confirm that **every code cell completed in that one pass with no restart and no error output**; a run that needed
    a restart or a second pass is recorded as such and is not promotion evidence;
 5. check each section's output against the notebook:
-   - Section 1: the install cell prints the isolated environment, `isolated_python` 3.12.12 and 50 locked packages;
+   - Section 1: the install cell prints the isolated environment, `isolated_python` 3.12.12 and 63 locked packages;
      the router reports the worker pid; the runtime record shows `NOTEBOOK_SOURCE.repository_revision` equal to
-     `metadata.dimer.generated_from.revision` and `torch` 2.14.0, `transformers` 4.57.6, `gliner` 0.2.29;
+     `metadata.dimer.generated_from.revision` and `torch` 2.14.0, `transformers` 5.20.2, `gliner` 0.2.30;
    - Section 3: both inline manifests asserted, 3 GLiNER files and 4 encoder files fetched (empty start) and
      verified, the pipeline loaded on the reported device; the following cell prints `load_warnings`;
    - Section 4: the record schema and limits, 24 records split 18 / 6, span counts per label on each side with no

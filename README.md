@@ -36,7 +36,7 @@ weights/mdeberta-v3-base-tokenizer/    config.json  tokenizer_config.json  spm.m
 
 ## Runtime note
 
-Building the fast DeBERTa-v2 tokenizer from `spm.model` requires `protobuf` and `sentencepiece`; both are pinned in `pyproject.toml`. Transformers 4.57.6 logs a generic "incorrect regex pattern / `fix_mistral_regex`" warning during that conversion; it references a Mistral tokenizer issue, does not apply to this SentencePiece model, and can be ignored (see `MODEL_CARD.md`, Runtime).
+Building the fast DeBERTa-v2 tokenizer from `spm.model` requires `protobuf` and `sentencepiece`; both are pinned in `pyproject.toml`. Transformers 5.20.2 logs a generic "incorrect regex pattern / `fix_mistral_regex`" warning during that conversion; it references a Mistral tokenizer issue, does not apply to this SentencePiece model, and can be ignored (see `MODEL_CARD.md`, Runtime).
 
 ## Tests
 
